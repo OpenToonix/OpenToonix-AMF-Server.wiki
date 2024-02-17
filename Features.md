@@ -6,3 +6,10 @@ OpenToonix AMF Server is currently in its early stages. This page shows the curr
 | --------------------- | ------- |
 | Find award by user ID | ❌     |
 | Save user award       | ❌     |
+
+## Cubes
+
+| Feature         | Support |
+| --------------- | ------- |
+| Find user cubes | ❌     |
+| Save user cubes | ❌     |
