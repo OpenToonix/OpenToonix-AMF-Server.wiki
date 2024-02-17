@@ -26,6 +26,7 @@ OpenToonix AMF Server is currently in its early stages. This page shows the curr
 
 | Feature         | Support |
 | -------------------------------------------- | ------- |
+| Ban users                                    | ❌     |
 | Filter public and private messages           | ❌     |
 | Set type of filter (`white` or `black` list) | ❌     |
 
