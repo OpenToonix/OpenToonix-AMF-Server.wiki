@@ -2,10 +2,10 @@ OpenToonix AMF Server is currently in its early stages. This page shows the curr
 
 ## Awards
 
-| Feature               | Support |
-| --------------------- | ------- |
-| Find award by user ID | ❌     |
-| Save user award       | ❌     |
+| Feature          | Support |
+| ---------------- | ------- |
+| Find user awards | ❌     |
+| Save user awards | ❌     |
 
 ## Credits (for minigames)
 
@@ -28,3 +28,17 @@ OpenToonix AMF Server is currently in its early stages. This page shows the curr
 | -------------------------------------------- | ------- |
 | Filter public and private messages           | ❌     |
 | Set type of filter (`white` or `black` list) | ❌     |
+
+## Relationships
+
+| Feature                    | Support |
+| -------------------------- | ------- |
+| Add friends                | ❌     |
+| Block friends              | ❌     |
+| Delete friends             | ❌     |
+| Retrieve friend lists      | ❌     |
+| Retrieve friend requests   | ❌     |
+| Retrieve  private messages | ❌     |
+| Send friend requests       | ❌     |
+| Send private messages      | ❌     |
+| Unblock friends            | ❌     |
