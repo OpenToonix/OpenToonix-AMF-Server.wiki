@@ -42,9 +42,3 @@ OpenToonix AMF Server is currently in its early stages. This page shows the curr
 | Send friend requests       | ❌     |
 | Send private messages      | ❌     |
 | Unblock friends            | ❌     |
-
-## Users
-
-| Feature      | Support |
-| ------------ | ------- |
-| Report users | ❌     |
