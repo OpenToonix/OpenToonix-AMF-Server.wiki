@@ -7,6 +7,14 @@ OpenToonix AMF Server is currently in its early stages. This page shows the curr
 | Find award by user ID | ❌     |
 | Save user award       | ❌     |
 
+## Credits (for minigames)
+
+| Feature                         | Support |
+| ------------------------------- | ------- |
+| Add credits                     | ❌     |
+| Generate keys of one single use | ❌     |
+| Rest credits                    | ❌     |
+
 ## Cubes
 
 | Feature         | Support |
